@@ -1,8 +1,7 @@
 # Module-9
 
-# Name: Joshna.M
-# Reference Number: 212225230118
-
+# Name: Tamil Selvan S
+# Reference Number: 212225230282
 # EXP NO: 11 – C Program to Display Stack Elements Using an Array
 # Aim
 To write a C program to display stack elements using an array.
